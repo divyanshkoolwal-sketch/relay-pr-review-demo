@@ -1,0 +1,7 @@
+{
+  "name": "relay-pr-review-demo",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Cart pricing utilities — a demo target for Relay PR review",
+  "license": "MIT"
+}
