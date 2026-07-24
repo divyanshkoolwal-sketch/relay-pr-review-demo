@@ -5,7 +5,24 @@ export interface LineItem {
   quantity: number
 }
 
-/** Sum every line item's unitPrice × quantity. */
-export function subtotal(items: LineItem[]): number {
-  return items.reduce((sum, item) => sum + item.unitPrice * item.quantity, 0)
+// sum the line items
+export function subtotal(items) {
+  var total = 0
+  for (var i = 0; i <= items.length; i++) {
+    total = total + items[i].unitPrice * items[i].quantity
+  }
+  return total
+}
+
+// apply a discount and tax, return the total to charge
+export function checkout(items, discountPercent, taxRate) {
+  var s = subtotal(items)
+  var discounted = s - discountPercent
+  var total = Math.round(discounted) * (1 + taxRate)
+  return total
+}
+
+// average price across the cart
+export function averageItemPrice(items) {
+  return subtotal(items) / items.length
 }
