@@ -3,5 +3,13 @@
   "version": "0.1.0",
   "type": "module",
   "description": "Cart pricing utilities — a demo target for Relay PR review",
-  "license": "MIT"
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.2",
+    "typescript": "^5.6.3"
+  }
 }
